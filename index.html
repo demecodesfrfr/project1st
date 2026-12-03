@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="burgerbar">
+        <button><img src="/assets/logo.png" alt="" /></button>
+        <button onclick="navigationBar.classList.toggle('show')">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="login">
+        <a href=""><img src="/assets/profile.jpg" alt="" /> Log in</a>
+        <button><i class="fa-solid fa-cart-shopping"></i></button>
+      </div>
+    </nav>
+    <div class="navigationBar" id="navigationBar">
+      <i class="fa-solid fa-xmark" id="Xbutton" onclick="navigationBar.classList.toggle('show')"></i>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Shop</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+      <img src="./assets/PlaceholderLC.png" alt="">
+    </div>
+    <!-- make this with display grid, make a tags and + button for "shopPosters" with position absolute :D -->
+    <header>
+      <div class="mainText">
+        <h1>Bold Art That Speaks Up</h1>
+        <p>
+          Real and expressive print for walls <br />
+          that have something to say
+        </p>
+      </div>
+      <div class="shopPosters">
+        <a href=""
+          >Shop All Posters<span><i class="fa-solid fa-arrow-up-long"></i></span
+        ></a>
+        <div class="imgLeft">
+          <button><i class="fa-solid fa-plus"></i></button>
+          <a href="">$55.00</a>
+        </div>
+        <div class="imgRight">
+          <button><i class="fa-solid fa-plus"></i></button>
+          <a href="">$52.00</a>
+        </div>
+      </div>
+      <!-- do this with backgroundimage -->
+      <div class="bigImage"></div>
+    </header>
+    <main>
+      <h2>Find Your vibe by Categories</h2>
+      <div class="options">
+        <div class="images">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <img src="./assets/PlaceholderLC.png" alt="" />
+        </div>
+        <div class="rasterized">
+          <h3>01 Rasterized Icons</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+            minima vel, pariatur, odit aspernatur molestias neque maiores eum
+            quis fugit illo sint ratione corrupti accusantium?
+          </p>
+          <a href=""
+            >Shop All Posters<span
+              ><i class="fa-solid fa-arrow-up-long"></i></span
+          ></a>
+        </div>
+        <div class="abstract">
+          <h3>02 Abstract Labs</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+            minima vel, pariatur, odit aspernatur molestias neque maiores eum
+            quis fugit illo sint ratione corrupti accusantium?
+          </p>
+          <a href=""
+            >Shop All Posters<span
+              ><i class="fa-solid fa-arrow-up-long"></i></span
+          ></a>
+        </div>
+        <div class="experimental">
+          <h3>03 Experimental Beats</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+            minima vel, pariatur, odit aspernatur molestias neque maiores eum
+            quis fugit illo sint ratione corrupti accusantium?
+          </p>
+          <a href=""
+            >Shop All Posters<span
+              ><i class="fa-solid fa-arrow-up-long"></i></span
+          ></a>
+        </div>
+      </div>
+    </main>
+    <section>
+      <div class="offPress">
+        <h2>
+          Fresh Off <br />
+          The Press
+        </h2>
+        <p>
+          The latest additions to our <br />
+          vintage-inspired collection
+        </p>
+      </div>
+      <div class="sectionImage">
+        <div class="imgHolder">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <button><i class="fa-solid fa-plus"></i></button>
+          <a href="">$40.00</a>
+        </div>
+      </div>
+      <div class="arrivals">
+        <a href=""
+          >View New Arrivals<span
+            ><i class="fa-solid fa-arrow-up-long"></i></span
+        ></a>
+      </div>
+    </section>
+    <div class="qualityPaper">
+      <ul>
+        <li><h2>EXPRESS GLOBAL SHIPPING</h2></li>
+        <li><h2>ARCHIVAL QUALITY PAPER</h2></li>
+        <li><h2>PLANET FRIENDLY PACKAGING</h2></li>
+        <li><h2>EXPRESS GLOBAL SHIPPING</h2></li>
+        <li><h2>ARCHIVAL QUALITY PAPER</h2></li>
+        <li><h2>PLANET FRIENDLY PACKAGING</h2></li>
+      </ul>
+    </div>
+    <section class="discounts">
+      <div class="discounts-image">
+        <video src="./assets/discountsvid.mp4" autoplay loop muted></video>
+      </div>
+      <div class="rightText">
+        <h2>Get 10% Off <br />Orders Over $75</h2>
+        <p>
+          More art, more savings. <br />
+          Your wallets will thank you
+        </p>
+        <p>
+          *Discount applied <br />
+          automatically at checkout.
+        </p>
+        <a href=""
+          >Shop the Collection<span
+            ><i class="fa-solid fa-arrow-up-long"></i></span
+        ></a>
+      </div>
+    </section>
+    <section class="fanFavorites">
+      <h2>Fan Favorites</h2>
+      <p>
+        These tried-and-true prints are <br />
+        loved for a reason
+      </p>
+      <div class="cards">
+        <div class="card">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <a href="">Lorem, ipsum dolor. <span>$55.00</span></a>
+          <button>Add to Collection</button>
+        </div>
+        <div class="card">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <a href="">Lorem, ipsum dolor. <span>$55.00</span></a>
+          <button>Add to Collection</button>
+        </div>
+        <div class="card">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <a href="">Lorem, ipsum dolor. <span>$55.00</span></a>
+          <button>Add to Collection</button>
+        </div>
+        <div class="card">
+          <img src="./assets/PlaceholderLC.png" alt="" />
+          <a href="">Lorem, ipsum dolor. <span>$55.00</span></a>
+          <button>Add to Collection</button>
+        </div>
+      </div>
+    </section>
+    <section class="goodStuff">
+      <div class="goodText">
+        <h2>
+          Get In On The <br />
+          Good Stuff
+        </h2>
+        <p>
+          Be the first to know about new <br />
+          drops and exclusive deals. Get 10% <br />
+          off your first order.
+        </p>
+      </div>
+      <form>
+        <label for="">First Name*</label>
+        <input type="text" />
+        <label for="">Last Name*</label>
+        <input type="text" />
+        <label for="">Phone</label>
+        <input type="text" />
+        <label for="">Email*</label>
+        <input type="email" />
+        <div class="inputBox">
+          <input type="checkbox" />
+          <p>Yes, Subscribe me to your newsletter. *</p>
+        </div>
+        <button>Subscribe</button>
+      </form>
+    </section>
+    <footer>
+      <!-- make this with display grid or no responsiveness -->
+      <img src="./assets/logo.png" alt="" />
+      <div class="footerMenu">
+        <ul>
+          <li><h2>Menu</h2></li>
+          <li><p>Home</p></li>
+          <li><p>Shop</p></li>
+          <li><p>About</p></li>
+          <li><p>Contact</p></li>
+        </ul>
+      </div>
+      <div class="footerContact">
+        <h2>Contact</h2>
+        <p>
+          500 Terry Francine St, <br />
+          San Francisco, CA 94158 <br />
+          123-456-7890 <br />
+          info@mysite.com
+        </p>
+      </div>
+      <div class="footerLegal">
+        <ul>
+          <li><h2>Legal Pages</h2></li>
+          <li><p>Refund Policy</p></li>
+          <li><p>Shipping Policy</p></li>
+          <li><p>Accesibility Statements</p></li>
+          <li><p>Terms and Conditions</p></li>
+          <li><p>Privacy Policy</p></li>
+          <li>
+            <p>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-tiktok"></i>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
