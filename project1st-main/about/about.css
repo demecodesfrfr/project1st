@@ -1,0 +1,246 @@
+body {
+  background: white;
+}
+
+main {
+  margin-top: 100px;
+
+  section {
+    min-height: 88vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px solid black;
+
+    .left {
+      min-height: 88vh;
+      border-right: 1px solid #111;
+      background:
+        linear-gradient(
+          90deg,
+          transparent 49.5%,
+          rgba(17, 17, 17, 0.12) 49.5% 50.5%,
+          transparent 50.5%
+        ),
+        linear-gradient(
+          155deg,
+          transparent 0 35%,
+          rgba(255, 255, 255, 0.75) 35% 38%,
+          transparent 38%
+        ),
+        radial-gradient(circle at 70% 28%, #f7eee3 0 7%, transparent 7.5%),
+        linear-gradient(
+          135deg,
+          #bfcdd4 0 48%,
+          #e4ded2 48% 62%,
+          #8f9b9e 62% 100%
+        );
+      position: relative;
+      overflow: hidden;
+    }
+
+    .right {
+      min-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 36px;
+      padding: 70px;
+      text-align: center;
+
+      h1 {
+        font-size: clamp(48px, 6vw, 86px);
+        line-height: 0.9;
+        font-weight: 700;
+      }
+
+      p {
+        max-width: 560px;
+        font-size: 17px;
+        line-height: 1.7;
+      }
+    }
+  }
+
+  .mission {
+    min-height: 62vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 34px;
+    padding: 80px 20%;
+    text-align: center;
+
+    h1 {
+      font-size: clamp(42px, 5vw, 72px);
+      line-height: 1;
+    }
+
+    p {
+      max-width: 780px;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+  }
+}
+
+.navigationBar {
+  ul {
+    li:nth-child(3) {
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  nav {
+    height: 74px;
+
+    button {
+      margin-right: 18px;
+    }
+  }
+
+  main {
+    margin-top: 74px;
+
+    section {
+      grid-template-columns: 1fr;
+
+      .left,
+      .right {
+        min-height: 480px;
+      }
+
+      .left {
+        border-right: 0;
+        border-bottom: 1px solid #111;
+      }
+
+      .right {
+        padding: 60px 30px;
+
+        h1 {
+          font-size: 58px;
+        }
+      }
+    }
+
+    .mission {
+      min-height: 500px;
+      padding: 70px 10%;
+
+      h1 {
+        font-size: 52px;
+      }
+    }
+  }
+
+  footer {
+    height: auto;
+    min-height: 380px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  .navigationBar {
+    width: min(78vw, 360px);
+    height: 100vh;
+
+    #Xbutton {
+      right: 20px;
+      align-self: flex-end;
+    }
+
+    img {
+      height: 45%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    height: 64px;
+    padding-inline: 6px;
+
+    .login a {
+      font-size: 0;
+
+      img {
+        margin-right: 0;
+      }
+    }
+
+    button {
+      margin-right: 8px;
+    }
+  }
+
+  main {
+    margin-top: 64px;
+
+    section {
+      min-height: 0;
+
+      .left {
+        min-height: 360px;
+
+        &::before {
+          width: 58%;
+          height: 58%;
+          left: 21%;
+          top: 16%;
+          border-width: 12px;
+        }
+
+        &::after {
+          left: 30%;
+          bottom: 10%;
+        }
+      }
+
+      .right {
+        min-height: 380px;
+        gap: 24px;
+        padding: 45px 20px;
+
+        h1 {
+          font-size: 42px;
+        }
+
+        p {
+          font-size: 15px;
+        }
+      }
+    }
+
+    .mission {
+      min-height: 420px;
+      padding: 50px 20px;
+
+      h1 {
+        font-size: 38px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+    }
+  }
+
+  .navigationBar {
+    width: 88vw;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+    min-height: 620px;
+
+    img {
+      width: 50%;
+      max-width: 220px;
+    }
+  }
+}
