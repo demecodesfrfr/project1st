@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="about.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="burgerbar">
+        <a href="../index.html"
+          ><button><img src="/assets/logo.png" alt="" /></button
+        ></a>
+        <button onclick="navigationBar.classList.toggle('show')">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="login">
+        <a href=""><img src="/assets/profile.jpg" alt="" /> Log in</a>
+        <button><i class="fa-solid fa-cart-shopping"></i></button>
+      </div>
+    </nav>
+    <div class="navigationBar" id="navigationBar">
+      <i
+        class="fa-solid fa-xmark"
+        id="Xbutton"
+        onclick="navigationBar.classList.toggle('show')"
+      ></i>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../shop/shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="../contact/contact.html">Contact</a></li>
+      </ul>
+      <img src="../assets/art-grid.svg" alt="Blue and yellow geometric art print" />
+    </div>
+    <main>
+      <section>
+        <div class="left"></div>
+        <div class="right">
+          <h1>
+            Rewind & <br />
+            Reframe
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
+            necessitatibus dignissimos, hic et mollitia laboriosam enim. Tenetur
+            sequi eos, ut beatae suscipit ea laboriosam quod repellendus
+            consectetur voluptatibus alias iure. Magnam maiores est, deleniti
+            aperiam id cum officiis, minus voluptates nulla itaque quod placeat
+            corporis cupiditate consequatur obcaecati earum? Repellat?
+          </p>
+        </div>
+      </section>
+      <section class="mission">
+        <h1>
+          Good-Looking Walls <br />
+          for Everyone
+        </h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
+          necessitatibus dignissimos, hic et mollitia laboriosam enim. Tenetur
+          sequi eos, ut beatae suscipit ea laboriosam quod repellendus
+          consectetur voluptatibus alias iure. Magnam maiores est, deleniti
+          aperiam id cum officiis, minus voluptates nulla itaque quod placeat
+          corporis cupiditate consequatur obcaecati earum? Repellat?
+        </p>
+      </section>
+    </main>
+    <footer>
+      <img src="../assets/logo.png" alt="" />
+      <div class="footerMenu">
+        <ul>
+          <li><h2>Menu</h2></li>
+          <li><p><a href="../index.html">Home</a></p></li>
+          <li><p><a href="shop.html">Shop</a></p></li>
+          <li><p><a href="../about/about.html">About</a></p></li>
+          <li><p><a href="../contact/contact.html">Contact</a></p></li>
+        </ul>
+      </div>
+      <div class="footerContact">
+        <h2>Contact</h2>
+        <p>
+          500 Terry Francine St, <br />
+          San Francisco, CA 94158 <br />
+          123-456-7890 <br />
+          info@mysite.com
+        </p>
+      </div>
+      <div class="footerLegal">
+        <ul>
+          <li><h2>Legal Pages</h2></li>
+          <li><p>Refund Policy</p></li>
+          <li><p>Shipping Policy</p></li>
+          <li><p>Accesibility Statements</p></li>
+          <li><p>Terms and Conditions</p></li>
+          <li><p>Privacy Policy</p></li>
+          <li>
+            <p>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-tiktok"></i>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

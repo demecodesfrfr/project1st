@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#b9dce8"/>
+  <circle cx="610" cy="190" r="110" fill="#ed6a5a"/>
+  <path d="M0 690L800 330V1000H0Z" fill="#087ecb"/>
+  <path d="M0 760L800 450" stroke="#f7f1df" stroke-width="34"/>
+  <rect x="100" y="120" width="330" height="430" fill="#f7f1df" stroke="#111" stroke-width="18"/>
+  <path d="M100 550L430 120M430 550L100 120" stroke="#111" stroke-width="18"/>
+  <text x="490" y="850" fill="#111" font-family="monospace" font-size="48" transform="rotate(-90 490 850)">NEW FORMS</text>
+</svg>
